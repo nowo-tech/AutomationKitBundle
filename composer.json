@@ -1,0 +1,16 @@
+{
+    "name": "nowo-tech/automation-kit-bundle",
+    "description": "Automation for Symfony: event-triggered rules with conditions, delays and actions, and timed sequences; tagged triggers, conditions and actions run through Messenger with idempotency, loop guards, rate limits, a kill switch and a run log.",
+    "type": "symfony-bundle",
+    "license": "MIT",
+    "keywords": ["symfony", "symfony-bundle", "automation", "workflow", "rules", "sequences", "messenger"],
+    "authors": [{"name": "Nowo.tech", "homepage": "https://nowo.tech"}],
+    "require": {
+        "php": ">=8.2",
+        "symfony/framework-bundle": "^7.4 || ^8.0"
+    },
+    "autoload": {
+        "psr-4": {"Nowo\\AutomationKitBundle\\": "src/"}
+    },
+    "minimum-stability": "stable"
+}
